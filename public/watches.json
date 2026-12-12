@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Black Steel Day-Date Watch",
+      "category": "mens-watches",
+      "price": 189.99,
+      "brand": "Syveston",
+      "rating": 4.7,
+      "description": "Bold black stainless steel watch with a navy textured dial, day-date display and luminous markers.",
+      "thumbnail": "/images/watch-1.png"
+    },
+    {
+      "id": 2,
+      "title": "Gold Chronograph Gift Set",
+      "category": "mens-watches",
+      "price": 129.99,
+      "brand": "POSI JF",
+      "rating": 4.4,
+      "description": "Gold-tone chronograph with a deep blue dial, comes in a gift box with a ring, chain and pendant.",
+      "thumbnail": "/images/watch-2.png"
+    },
+    {
+      "id": 3,
+      "title": "Matte Black Octagon Watch",
+      "category": "womens-watches",
+      "price": 149.99,
+      "brand": "Modern Time",
+      "rating": 4.6,
+      "description": "Stylish matte black octagonal watch with a soft-touch finish and a link bracelet.",
+      "thumbnail": "/images/watch-3.png"
+    },
+    {
+      "id": 4,
+      "title": "Two-Tone Gold Diamond Watch",
+      "category": "womens-watches",
+      "price": 119.99,
+      "brand": "Royal Gold",
+      "rating": 4.5,
+      "description": "Classic two-tone gold and silver quartz watch with a fluted bezel and crystal hour markers.",
+      "thumbnail": "/images/watch-4.png"
+    },
+    {
+      "id": 5,
+      "title": "Digital Analog Leather Sports Watch",
+      "category": "mens-watches",
+      "price": 99.99,
+      "brand": "Sport Pro",
+      "rating": 4.3,
+      "description": "Dual display sports watch with a black dial, steel bezel and a comfortable leather strap.",
+      "thumbnail": "/images/watch-5.png"
+    },
+    {
+      "id": 6,
+      "title": "Brown Leather Chronometer Watch",
+      "category": "mens-watches",
+      "price": 59.99,
+      "brand": "Chrono",
+      "rating": 4.2,
+      "description": "Casual square-case watch with a grey dial, bold numeral and a soft tan leather strap.",
+      "thumbnail": "/images/watch-6.png"
+    },
+    {
+      "id": 7,
+      "title": "Black Gold Ceramic Quartz Watch",
+      "category": "womens-watches",
+      "price": 139.99,
+      "brand": "Positif",
+      "rating": 4.8,
+      "description": "Elegant black dial quartz watch with gold hands, tiny crystal markers and a black-gold link strap.",
+      "thumbnail": "/images/watch-7.png"
+    },
+    {
+      "id": 8,
+      "title": "Minimal Black Mesh Watch",
+      "category": "womens-watches",
+      "price": 49.99,
+      "brand": "Minimal Co",
+      "rating": 4.4,
+      "description": "Ultra-thin minimalist black watch with a mesh strap. Simple, light and perfect for daily wear.",
+      "thumbnail": "/images/watch-8.png"
+    }
+  ]
+}
